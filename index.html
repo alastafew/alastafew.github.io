@@ -267,7 +267,7 @@
                         
                         <li><strong>Important:</strong> For sliders and toggles, you can use variables:<div class="code-block">VolumeSet{$V} — where {$V} is the slider value (-100...24) in ASCII format<br>PowerSet{$V} — where {$V} is the toggle value (0/1) in ASCII format<br>VolumeSet{$V2} — where {$V2} is the slider value consisting of two digits (00...99) in ASCII format<br>VolumeSet{$H} — where {$H} is the slider value in HEX format, 2 bytes<br>Power{$ON} — where {$ON} will substitute 'ON' or 'OFF'<br>Power{$On} — where {$On} will substitute 'On' or 'Off'</div></li>
                         
-                        <li><strong>Crestron controllers:</strong> (PRO-3,RMC-3...etc):<div class="code-block">{$Crestron(4,d,21)} - where ID04, Digital Join, 21, Toggle Value (0/1)<br>{$Crestron(05,d,15,1)} — where ID05, Digital Join, 15, Button On (Value = 1)<br>{$Crestron(5,d,15,0)} — where ID05, Digital Join, 15, Button Off (Value = 0)<br>{$Crestron(03,a,5)} — where ID03, Analog Join, 5, Slider Value (0...100)</div></li>
+                        <li><strong>CRESTRON control processors:</strong> (PRO3,RMC3...etc):<div class="code-block">{$Crestron(4,d,21)} - where ID04, Digital Join, 21, Toggle Value (0/1)<br>{$Crestron(05,d,15,1)} — where ID05, Digital Join, 15, Button On (Value = 1)<br>{$Crestron(5,d,15,0)} — where ID05, Digital Join, 15, Button Off (Value = 0)<br>{$Crestron(03,a,5)} — where ID03, Analog Join, 5, Slider Value (0...100)</div></li>
                         
                         <li><strong>Format:</strong> Select ASCII or HEX command format.</li>
                         
