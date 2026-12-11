@@ -133,7 +133,7 @@
             <div class="hero-content">
                 <span class="badge">iOS</span>
                 <h1>Turn your device into a <span style="color: #7b4f9e;">professional AV Control center.</span></h1>
-                <p class="subhead">Communicate with any equipment via TCP, UDP, HTTP, Telnet, or SSH to manage audio, video, DSP, and PTZ cameras.</p>
+                <p class="subhead">Communicate with any equipment via TCP, UDP, HTTP, Telnet, JSON-RPC, WebSocket or TCP-Server to manage audio, video, DSP, and PTZ cameras.</p>
                 <p class="subhead">Build your own custom interface in any of 17 languages, adding your own buttons, toggles, and sliders to control it all, exactly the way you want.</p>
                 <div class="hero-buttons">
                     <a href="https://apps.apple.com/en/app/avcommander/id6760185878" class="btn-primary">Download on the App Store</a>
@@ -173,14 +173,14 @@
                     <h2>AVCommander User Manual</h2>
 
                     <h3>OVERVIEW</h3>
-                    <p>AVCommander is a professional application for iPhone and iPad that turns your iOS device into a powerful AV equipment control panel over IP networks. Instead of complex programming and using third-party controllers, AVCommander allows you to create an intuitive control interface "on the fly" by simply adding devices and their commands. The application is suitable for controlling DSP processors, HDMI matrices, PTZ cameras, video walls, VCS codecs, and any other equipment that supports TCP, UDP, Telnet, SSH, or HTTP protocols.</p>
+                    <p>AVCommander is a professional application for iPhone and iPad that turns your iOS device into a powerful AV equipment control panel over IP networks. Instead of complex programming and using third-party controllers, AVCommander allows you to create an intuitive control interface "on the fly" by simply adding devices and their commands. The application is suitable for controlling DSP processors, HDMI matrices, PTZ cameras, video walls, VCS codecs, and any other equipment that supports TCP, UDP, HTTP, Telnet, JSON-RPC, WebSocket or TCP-Server protocols.</p>
 
                     <h3>KEY FEATURES</h3>
                     <ul>
                         <li><strong>Dynamic Interface Generation:</strong> The control interface is built automatically based on the devices and commands you add.</li>
                         <li><strong>Wide Equipment Support:</strong> Ready-made UI templates for Audio (DSP), Video (matrices, video walls), Camera (PTZ), Codec, Congress, and other device types.</li>
                         <li><strong>Flexible Command Management:</strong> Ability to add, edit, and delete commands. Support for buttons, toggles, and sliders.</li>
-                        <li><strong>Multiple Protocols:</strong> Native support for TCP, UDP, Telnet, SSH, and HTTP (REST API).</li>
+                        <li><strong>Multiple Protocols:</strong> Native support for TCP, UDP, HTTP, Telnet, JSON-RPC, WebSocket or TCP-Server (REST API).</li>
                         <li><strong>Import and Export Configurations:</strong> Fast system deployment and backup using JSON files.</li>
                         <li><strong>Access Protection:</strong> Ability to set a UI password to prevent unauthorized access to settings.</li>
                         <li><strong>Server Independence:</strong> Direct peer-to-peer communication with equipment without intermediate servers.</li></ul>
@@ -232,7 +232,7 @@
                     <div class="screenshot-container"><div class="image-gallery"><div class="iphone-frame"><img src="https://drive.google.com/thumbnail?id=19GolkNFZIBbYdoap_mkPTGHsBvTkZXzH&sz=w400" alt="Other Device"></div><div class="iphone-frame"><img src="https://drive.google.com/thumbnail?id=1akjo484TOhpdTqdDNOFbkDf38r_tHCcX&sz=w400" alt="Other Device"></div></div></div>
 
                     <p>Fill in the device information:</p>
-                    <ul><li><strong>Device name:</strong> Enter a descriptive name (e.g., "Barco GreenBCM").</li><li><strong>IP-address:</strong> Enter the device's IP address on the local network (e.g., 192.168.0.100).</li><li><strong>Port:</strong> Specify the control port (e.g., 23 for Telnet, 80 for HTTP).</li><li><strong>Protocol:</strong> Select the communication protocol: TCP, UDP, Telnet, SSH, or HTTP.</li></ul>
+                    <ul><li><strong>Device name:</strong> Enter a descriptive name (e.g., "Barco GreenBCM").</li><li><strong>IP-address:</strong> Enter the device's IP address on the local network (e.g., 192.168.0.100).</li><li><strong>Port:</strong> Specify the control port (e.g., 23 for Telnet, 80 for HTTP).</li><li><strong>Protocol:</strong> Select the communication protocol: TCP, UDP, HTTP, Telnet, JSON-RPC, WebSocket or TCP-Server.</li></ul>
                     <div class="screenshot-container"><div class="image-gallery"><div class="iphone-frame"><img src="https://drive.google.com/thumbnail?id=1CVXkfNDl8kyzkeytbW7kydkdl3z_OhVP&sz=w400" alt="Add New Device"></div><div class="iphone-frame"><img src="https://drive.google.com/thumbnail?id=1KiWgy52W4nLP0L4cbROJZgAz7e3W2bon&sz=w400" alt="Add New Device"></div></div></div>
 
                     <p>Tap "Save" to save the device. It will appear in the list. The device is saved automatically.</p>
@@ -305,7 +305,7 @@
 <tr><th>Problem</th><th>Possible Solutions</th></tr>
 </thead>
 <tbody>
-<tr><td>Device does not respond to commands</td><td>1. Verify the IP address and port in device settings.<br>2. Ensure your iOS device and AV equipment are on the same network.<br>3. Check that the correct protocol is selected (TCP, UDP, Telnet, SSH).<br>4. Verify the command format (ASCII or HEX).<br>5. Check command syntax (e.g., presence of \r\n characters).</td></tr>
+<tr><td>Device does not respond to commands</td><td>1. Verify the IP address and port in device settings.<br>2. Ensure your iOS device and AV equipment are on the same network.<br>3. Check that the correct protocol is selected (TCP, UDP, HTTP, Telnet, JSON-RPC, WebSocket or TCP-Server).<br>4. Verify the command format (ASCII or HEX).<br>5. Check command syntax (e.g., presence of \r\n characters).</td></tr>
 <tr><td>Device does not appear in the list</td><td>1. Make sure you are in "Edit Mode".<br>2. Verify that the device was successfully added (a confirmation message appears when saving).</td></tr>
 <tr><td>Cannot import JSON file</td><td>1. Ensure the file has the correct structure and is not corrupted.<br>2. Try exporting the current configuration to see the reference JSON structure.<br>3. Try importing a JSON configuration from the <a href="https://github.com/alastafew/drivers-library" target="_blank" style="color: #7b4f9e; text-decoration: none;">Drivers Library</a>.</td></tr>
 <tr><td>Forgot UI password</td><td>Unfortunately, for security reasons, the password cannot be recovered. The only solution is to delete and reinstall the app. All device configurations will be lost if you did not export them beforehand.</td></tr>
@@ -313,7 +313,7 @@
 </table>
 
                     <h3>FAQ (Frequently Asked Questions)</h3>
-                    <div class="note-box"><p><strong>Which protocols does AVCommander support?</strong><br>The app natively supports TCP, UDP, Telnet, SSH, and HTTP (REST API).</p><p><strong>Can I control devices across different subnets?</strong><br>Yes, as long as your network router is configured to route traffic between the subnets. The app communicates directly with the IP addresses you provide.</p><p><strong>How do I hide a command from the UI without deleting it?</strong><br>In "Edit Device", tap the "eye" icon next to the command name. Commands without an "eye" icon are mandatory and cannot be hidden or deleted.</p><p><strong>Where can I find ready-made device command configurations?</strong><br><a href="https://github.com/alastafew/drivers-library" target="_blank" style="color: #7b4f9e; text-decoration: none;">Drivers Library Link</a></p><p><strong>Does the app collect my personal data?</strong><br>No. AVCommander is a standalone app that does not collect or upload any user information. All device configurations and settings remain exclusively on your device.</p></div>
+                    <div class="note-box"><p><strong>Which protocols does AVCommander support?</strong><br>The app natively supports TCP, UDP, HTTP, Telnet, JSON-RPC, WebSocket or TCP-Server (REST API).</p><p><strong>Can I control devices across different subnets?</strong><br>Yes, as long as your network router is configured to route traffic between the subnets. The app communicates directly with the IP addresses you provide.</p><p><strong>How do I hide a command from the UI without deleting it?</strong><br>In "Edit Device", tap the "eye" icon next to the command name. Commands without an "eye" icon are mandatory and cannot be hidden or deleted.</p><p><strong>Where can I find ready-made device command configurations?</strong><br><a href="https://github.com/alastafew/drivers-library" target="_blank" style="color: #7b4f9e; text-decoration: none;">Drivers Library Link</a></p><p><strong>Does the app collect my personal data?</strong><br>No. AVCommander is a standalone app that does not collect or upload any user information. All device configurations and settings remain exclusively on your device.</p></div>
                 </div>
             </div>
         </div>
